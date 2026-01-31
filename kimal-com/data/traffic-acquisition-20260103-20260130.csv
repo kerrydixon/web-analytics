@@ -1,0 +1,15 @@
+# ----------------------------------------
+# Traffic acquisition: Session primary channel group (Default channel group)
+# Account: Kimal PLC
+# Property: Kimal PLC
+# ----------------------------------------
+#
+# All Users
+# Start date: 20260103
+# End date: 20260130
+Session primary channel group (Default channel group),Sessions,Engaged sessions,Engagement rate,Average engagement time per session,Events per session,Event count,Key events,Session key event rate,Total revenue
+Direct,5248,2170,0.4134908536585366,18.105564024390244,4.141387195121951,21734,0,0,0
+Organic Search,2614,1465,0.5604437643458301,19.548201989288447,4.338561591430757,11341,0,0,0
+Referral,318,71,0.22327044025157233,8.641509433962264,3.6635220125786163,1165,0,0,0
+Unassigned,234,6,0.02564102564102564,23.072649572649574,1.6111111111111112,377,0,0,0
+Organic Social,43,17,0.3953488372093023,3.9767441860465116,3.9767441860465116,171,0,0,0
