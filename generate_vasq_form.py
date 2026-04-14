@@ -391,7 +391,7 @@ def build_pdf(filename="VasQ_Enquiry_Form_CX_Symposium.pdf"):
     y -= 1 * mm
     y = draw_radio(c, margin_x, y, "Assigned_To", "JonBaker", "Jon Baker")
     y = draw_radio(c, margin_x, y, "Assigned_To", "MariaDiazAlonso", "Maria Diaz Alonso")
-    y = draw_radio(c, margin_x, y, "Assigned_To", "ScottWalker", "Scott Walker")
+    y = draw_radio(c, margin_x, y, "Assigned_To", "BrettWalker", "Brett Walker")
 
     draw_footer(c)
     c.showPage()
